@@ -2,4 +2,4 @@ Welcome to the python wiki!
 
 [https://github.com/jsc0/repos/wiki/Kubernetes Kubernetes]
 
-[https://github.com/jsc0/repos/wiki/LPI LPI]
+[https://github.com/jsc0/repos/wiki/LPI---Using-mediawiki-sintax LPI]
