@@ -14,6 +14,10 @@ EXERCISE=`date`
 echo "Text $EXERCISE"
 </syntaxhighlight>
 
+<source lang="Language">
+ ....
+</source>
+
 = Mediawiki =
 == Sintax Highligh ==
 === Bash ===
