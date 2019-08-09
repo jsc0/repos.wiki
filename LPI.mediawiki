@@ -7,7 +7,7 @@ asdfasdfa
 = systemd =
 dfasdfasdf
 
-<syntaxhighlight lang="Bash">
+<syntaxhighlight lang="bash">
 EXERCISE=`date`
 echo "Text $EXERCISE"
 </syntaxhighlight>
