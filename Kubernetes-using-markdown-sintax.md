@@ -9,3 +9,9 @@ asdfasdfasdfa
 
 ## Installing K8s
 asdfasdfasdfa
+
+```bash
+HELLO=`true`
+if ( $HELLO==`true`);then
+echo "Hello"
+```
