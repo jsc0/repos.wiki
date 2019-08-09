@@ -9,10 +9,15 @@ asdfasdfa
 = systemd =
 dfasdfasdf
 
-<syntaxhighlight lang="bash">
+<syntaxhighlight lang="Bash">
  EXERCISE=`date`
  echo "Text $EXERCISE"
 </syntaxhighlight>
+
+<source lang="Bash">
+ EXERCISE=`date`
+ echo "Text $EXERCISE"
+</source>
 
 <source lang="Bash">
  echo "Hello"
