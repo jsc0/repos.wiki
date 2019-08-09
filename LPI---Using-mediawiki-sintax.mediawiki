@@ -25,7 +25,7 @@ if ( $HELLO==`true`);then
 echo "Hello"
 </source>
 
-<syntaxhighlight lang="Bash">
+<source lang="Bash">
 -bash-4.1$ ll
 total 11060
 drwxr-x--- 6 artifactory artifactory     4096 Nov 27  2017 access
