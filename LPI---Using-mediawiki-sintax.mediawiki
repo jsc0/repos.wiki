@@ -18,3 +18,5 @@ echo "Text $EXERCISE"
 == Sintax Highligh ==
 === Bash ===
 [https://www.mediawiki.org/wiki/Extension:SyntaxHighlight SyntaxHighlight ]
+
+<pre style="color: silver; background: black;">This text should look like a command line terminal output</pre>
