@@ -1,3 +1,5 @@
+[[file:https://www.lpi.org/sites/default/files/field/image/lpi-fb.jpg]]
+
 = GRUB =
 sdfasdf
 
