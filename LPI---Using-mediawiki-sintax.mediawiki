@@ -10,17 +10,17 @@ asdfasdfa
 dfasdfasdf
 
 <syntaxhighlight lang="Bash">
- EXERCISE=`date`
- echo "Text $EXERCISE"
+EXERCISE=`date`
+echo "Text $EXERCISE"
 </syntaxhighlight>
 
 <source lang="Bash">
- EXERCISE=`date`
- echo "Text $EXERCISE"
+EXERCISE=`date`
+echo "Text $EXERCISE"
 </source>
 
 <source lang="Bash">
- echo "Hello"
+echo "Hello"
 </source>
 
 = Mediawiki =
