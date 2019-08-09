@@ -1,11 +1,11 @@
 ![K8s logo](https://mapr.com/products/kubernetes/assets/k8s-logo.png)
 
-= Kuberntete Basics =
-Texztssfdas
+# Table of contents:
+1. [Kuberntete Basics] (#Kubernetes Basics)
+2. [Installing K8s] (#Installing K8s)
 
-= Install K8s =
-asdfasdf
+## Kuberntete Basics
+asdfasdfasdfa
 
-= The hard way =
-asdfasdf
-
+## Installing K8s
+asdfasdfasdfa
