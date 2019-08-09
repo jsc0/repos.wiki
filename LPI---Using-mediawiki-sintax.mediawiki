@@ -20,6 +20,8 @@ echo "Text $EXERCISE"
 </source>
 
 <source lang="Bash">
+HELLO=`true`
+if ( $HELLO==`true`);then
 echo "Hello"
 </source>
 
