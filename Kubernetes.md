@@ -4,7 +4,7 @@
 1. [Kuberntete Basics] (#Kubernetes Basics)
 2. [Installing K8s] (#Installing K8s)
 
-## Kuberntete Basics
+## Kuberntete Basics [](#){name=Kuberntete Basics}
 asdfasdfasdfa
 
 ## Installing K8s
