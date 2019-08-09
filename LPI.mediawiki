@@ -11,3 +11,8 @@ dfasdfasdf
 EXERCISE=`date`
 echo "Text $EXERCISE"
 </syntaxhighlight>
+
+= Mediawiki =
+== Sintax Highligh ==
+== Bash ==
+[https://www.mediawiki.org/wiki/Extension:SyntaxHighlight SyntaxHighlight ]
