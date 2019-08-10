@@ -1,8 +1,8 @@
 = Chance promt hostname =
 * For current shell:
 <source lang="Bash">
- PS1='\u@new_hostname_here \w\$ '
- PS1='\u@old-europa \w\$ '
+PS1='\u@new_hostname_here \w\$ '
+PS1='\u@old-europa \w\$ '
 </source>
 = Rsync =
 * With nohup to run it in the background:
