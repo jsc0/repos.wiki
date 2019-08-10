@@ -2,3 +2,7 @@
 * For current shell:
  PS1='\u@new_hostname_here \w\$ '
  PS1='\u@old-europa \w\$ '
+
+= Rsync =
+* With nohup to run it in the background:
+ nohup rsync -avz /var/opt/jfrog/artifactory/data/ 192.168.5.142:/var/opt/jfrog/artifactory/data/
