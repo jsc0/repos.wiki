@@ -8,6 +8,12 @@ asdfasdfa
 
 <clippy show="true">TextToCopy</clippy>
 
+<copylink> some text </copylink>
+
+or
+
+<copylink [text="string"]> some text </copylink>
+
 = systemd =
 dfasdfasdf
 
