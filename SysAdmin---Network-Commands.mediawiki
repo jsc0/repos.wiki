@@ -1,4 +1,4 @@
 = Chance promt hostname =
 * For current shell:
- PS1='\u@'''new_hostname_here''' \w\$ '
+ PS1='\u@new_hostname_here \w\$ '
  PS1='\u@old-europa \w\$ '
